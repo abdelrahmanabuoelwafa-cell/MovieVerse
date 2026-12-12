@@ -1,5 +1,7 @@
 # MovieVerse - Movie Explorer App
 
+> **Team project:** MovieVerse is a five-person team project. Original repository: [Zeiadd1310/MovieVerse---Movie-Explorer-App-](https://github.com/Zeiadd1310/MovieVerse---Movie-Explorer-App-). My part: the watchlist, watched and favorites screens (PR #21, +662/-508).
+
 Flutter application that allows users to explore trending movies,
 search for films, and save them to a watchlist using TMDB API.
 
